@@ -1,7 +1,7 @@
 url: $REQUEST_URL/api/v1/status
 status: up
 code: 200
-responseTime: 590
-lastUpdated: 2026-12-11T11:51:12.986Z
+responseTime: 511
+lastUpdated: 2026-12-12T12:00:41.227Z
 startTime: 2025-07-07T08:59:04.271Z
 generator: Upptime <https://github.com/upptime/upptime>
